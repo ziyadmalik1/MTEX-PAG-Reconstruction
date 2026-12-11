@@ -1,0 +1,20 @@
+Check,Value,Limit,Status,Advice
+"Indexed pixels (%)",83.18,>= 70,OK,
+"Retained austenite (% of indexed)",38.99,>= 5,OK,
+"Other phases (% of map)",0,<= 2,OK,
+"OR misfit at boundaries, median (deg)",2.84,<= 5,OK,
+"OR misfit above best candidate (deg)",2.27,<= 1,REVIEW,Another OR describes this map better. Repeat with opt.orMode = 'GT' and compare.
+"Requested OR accepted",1,= 1,OK,
+"Map assigned to austenite after growth (%)",99.95,>= 95,OK,
+"Fit after merging, median (deg)",2.81,<= 5,OK,
+"Fit after merging, within 5 deg (%)",99.91,>= 80,OK,
+"Hidden austenite, median error (deg)",0.83,<= 5,OK,
+"Hidden austenite, within 10 deg (%)",90.06,>= 85,OK,
+"Filled pixels (%)",15.39,<= 25,OK,
+"Empty pixels (%)",1.5,<= 5,OK,
+"Grains measured",70,>= 100,REVIEW,Too few grains for a reliable mean. Scan a larger area or combine maps.
+"Area in grains cut by the map edge (%)",38.53,<= 30,REVIEW,Edge exclusion biases the mean downwards. Compare the edge-corrected mean.
+"Largest grain / shorter map side (%)",23.78,<= 20,REVIEW,The map is small compared with the largest grains.
+"Effect of segmentation angle on mean (%)",2.98,<= 15,OK,
+"Effect of merging twins on mean (%)",42.86,<= 20,REVIEW,State clearly whether twins are counted as grains. Report both values.
+"Acquisition surface angle in file (deg)",0,= 0,OK,

@@ -1,0 +1,137 @@
+Prior austenite grain reconstruction report
+Specimen:          baseline
+Date:              11-Dec-2026 18:25:02
+Input file:        baseline.ctf (7566793 bytes, not modified)
+MATLAB:            26.1.0.3346908 (R2026a) Update 5
+MTEX:              mtex-7.0.0
+Austenite phase:   Iron fcc
+Transformed phase: Iron bcc
+OR:                Using KS.
+OR Euler angles:   335.797 10.529 65.797 deg (parent to child, Bunge)
+Run time:          1.4 min
+
+SETTINGS
+{
+  "ctfFile": "baseline.ctf",
+  "specimenName": "baseline",
+  "outputRoot": "",
+  "parentPhase": "",
+  "childPhase": "",
+  "eulerCorrection": 180,
+  "initialAngle": 3,
+  "orMode": "KS",
+  "growthAngle": 4,
+  "growthMinProb": [
+    0.8,
+    0.6,
+    0.4,
+    0.2,
+    0,
+    0
+  ],
+  "mergeAngle": 5,
+  "inclusionSize": 50,
+  "finalAngle": 5,
+  "cleanMinPixels": 10,
+  "denoise": true,
+  "measureMinPixels": 50,
+  "twinPolicy": "separate",
+  "twinTolerance": 5,
+  "validate": true,
+  "holdoutFraction": 0.2,
+  "holdoutTile": 25,
+  "sensitivityAngles": [
+    3,
+    5,
+    7.5,
+    10,
+    15
+  ],
+  "mergeSensitivity": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7.5,
+    10
+  ],
+  "figureResolution": 300,
+  "makeGif": true
+}
+
+IMPORTSTATISTICS
+    Pixels     StepSize_um    Indexed_pct    Austenite_pctOfIndexed    Transformed_pctOfIndexed    OtherPhases_pct
+    _______    ___________    ___________    ______________________    ________________________    _______________
+    1.2e+05       0.34          83.184               38.992                     61.008                    0       
+
+
+ORIENTATIONRELATIONSHIP
+       OR       AngleFromKS_deg    MedianBoundaryMisfit_deg    Within3deg_pct    Within5deg_pct    Used 
+    ________    _______________    ________________________    ______________    ______________    _____
+    "KS"                 0                  2.8416                 66.458             96.18        true 
+    "GT"            2.7832                 0.57585                 96.124             96.18        false
+    "NW"            5.2644                  2.5974                 82.722            96.136        false
+    "refine"        2.7698                 0.57637                 96.124             96.18        false
+
+
+RECONSTRUCTIONFIT
+          Stage          ParentGrains    ParentPixels_pct    PixelsTested    MedianFit_deg    FitWithin5deg_pct    FitAbove10deg_pct
+    _________________    ____________    ________________    ____________    _____________    _________________    _________________
+    "growth"                 5359             99.95             60849           0.34586               100                  0        
+    "mergeSimilar"            131             99.95             60849            2.8053            99.915                  0        
+    "mergeInclusions"         131             99.95             60849            2.8053            99.915                  0        
+
+
+HIDDENAUSTENITETEST
+    MergeAngle_deg    HiddenPixels    MedianError_deg    Within5deg_pct    Within10deg_pct    TwinRelatedError_pct    Used 
+    ______________    ____________    _______________    ______________    _______________    ____________________    _____
+           0             10218              2.835            89.264            90.057                3.4547           false
+           2             10218             2.8272            89.264            90.057                3.4547           false
+           3             10218             1.6521            89.264            90.057                3.4547           false
+           4             10218            0.96633            89.264            90.057                3.4547           false
+           5             10218            0.83286            89.391            90.057                3.4547           true 
+           6             10218            0.86032            89.607            90.057                3.7091           false
+         7.5             10218            0.86032            89.607            90.057                3.7091           false
+          10             10218            0.88177            89.607            90.057                3.7091           false
+
+
+STATISTICS
+     OriginalVariableNames      Twins separate, interior grains    Twins merged, interior grains    Twins separate, all grains    Twins merged, all grains
+    ________________________    _______________________________    _____________________________    __________________________    ________________________
+    {'N'                   }                     70                                32                            104                           58         
+    {'Mean_um'             }                 11.512                            16.447                         12.068                        16.77         
+    {'Median_um'           }                 10.674                            16.218                             11                       16.378         
+    {'SD_um'               }                  4.771                            5.2601                         4.9343                       4.8558         
+    {'SEM_um'              }                0.57024                           0.92987                        0.48385                       0.6376         
+    {'Min_um'              }                 3.0209                            4.1616                         3.0209                       4.1616         
+    {'Max_um'              }                 24.257                            27.509                         24.257                       27.509         
+    {'AreaWeightedMean_um' }                 15.258                            19.269                         15.864                        19.21         
+    {'EdgeCorrectedMean_um'}                 11.998                            17.009                            NaN                          NaN         
+    {'MapAreaCovered_pct'  }                  61.42                            53.864                         99.949                       99.958         
+    {'Headline'            }                      1                                 0                              0                            0         
+
+
+QUALITYCHECKS
+                       Check                        Value     Limit       Status                                           Advice                                      
+    ____________________________________________    _____    ________    ________    __________________________________________________________________________________
+    "Indexed pixels (%)"                            83.18    ">= 70"     "OK"        ""                                                                                
+    "Retained austenite (% of indexed)"             38.99    ">= 5"      "OK"        ""                                                                                
+    "Other phases (% of map)"                           0    "<= 2"      "OK"        ""                                                                                
+    "OR misfit at boundaries, median (deg)"          2.84    "<= 5"      "OK"        ""                                                                                
+    "OR misfit above best candidate (deg)"           2.27    "<= 1"      "REVIEW"    "Another OR describes this map better. Repeat with opt.orMode = 'GT' and compare."
+    "Requested OR accepted"                             1    "= 1"       "OK"        ""                                                                                
+    "Map assigned to austenite after growth (%)"    99.95    ">= 95"     "OK"        ""                                                                                
+    "Fit after merging, median (deg)"                2.81    "<= 5"      "OK"        ""                                                                                
+    "Fit after merging, within 5 deg (%)"           99.91    ">= 80"     "OK"        ""                                                                                
+    "Hidden austenite, median error (deg)"           0.83    "<= 5"      "OK"        ""                                                                                
+    "Hidden austenite, within 10 deg (%)"           90.06    ">= 85"     "OK"        ""                                                                                
+    "Filled pixels (%)"                             15.39    "<= 25"     "OK"        ""                                                                                
+    "Empty pixels (%)"                                1.5    "<= 5"      "OK"        ""                                                                                
+    "Grains measured"                                  70    ">= 100"    "REVIEW"    "Too few grains for a reliable mean. Scan a larger area or combine maps."         
+    "Area in grains cut by the map edge (%)"        38.53    "<= 30"     "REVIEW"    "Edge exclusion biases the mean downwards. Compare the edge-corrected mean."      
+    "Largest grain / shorter map side (%)"          23.78    "<= 20"     "REVIEW"    "The map is small compared with the largest grains."                              
+    "Effect of segmentation angle on mean (%)"       2.98    "<= 15"     "OK"        ""                                                                                
+    "Effect of merging twins on mean (%)"           42.86    "<= 20"     "REVIEW"    "State clearly whether twins are counted as grains. Report both values."          
+    "Acquisition surface angle in file (deg)"           0    "= 0"       "OK"        ""                                                                                
+
