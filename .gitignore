@@ -1,0 +1,29 @@
+# Experimental data: never commit
+*.ctf
+*.cpr
+*.crc
+*.ang
+*.osc
+*.h5
+*.h5oina
+*.oip
+data/
+
+# Results of analyses (the curated example is added on purpose)
+*_PAG_*/
+*.mat
+*.fig
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+*.mex*
+slprj/
+codegen/
+
+# System and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

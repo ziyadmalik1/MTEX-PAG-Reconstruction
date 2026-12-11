@@ -1,0 +1,8 @@
+*.m    text eol=lf
+*.md   text eol=lf
+*.csv  text
+*.mlx  binary
+*.png  binary
+*.gif  binary
+*.pdf  binary
+*.xlsx binary
